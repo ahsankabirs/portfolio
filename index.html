@@ -357,21 +357,8 @@
     }
     .papers h3 { font-size: 1.05rem; font-weight: 600; margin: 0 0 0.3rem; }
     .papers p { margin: 0; color: var(--muted); font-size: 0.95rem; }
-    .road {
-      display: grid;
-      grid-template-columns: 1fr 15rem;
-      margin-top: 0.6rem;
-    }
-    .axis-tag {
-      font-family: "IBM Plex Mono", ui-monospace, monospace;
-      font-size: 0.8rem;
-      letter-spacing: 0.08em;
-      color: var(--green);
-    }
-    .axis-tag.y { grid-column: 2; padding-left: 1.55rem; }
-    .axis-tag.x { grid-column: 1 / -1; justify-self: end; margin: 0.45rem 0 0; }
+    .road { margin-top: 0.6rem; }
     .roles {
-      grid-column: 1 / -1;
       list-style: none;
       display: grid;
       grid-template-columns: 1fr 1fr 1fr 15rem;
@@ -532,8 +519,6 @@
     .roles li::after { transition: background 0.25s, border-color 0.25s; }
     .roles li.in::after { background: var(--green); border-color: var(--green); }
     @media (max-width: 800px) {
-      .road { display: block; }
-      .axis-tag.y { margin-bottom: 0.35rem; }
       .roles { display: flex; flex-direction: column; }
       .roles::after { display: none; }
       .roles li, .roles li:nth-child(n) {
@@ -782,7 +767,6 @@
       <h2>The path</h2>
       <p class="intro">From the lab bench to the desk that runs a fleet.</p>
       <div class="road">
-        <span class="axis-tag y">""</span>
         <ol class="roles">
         <li>
           <span class="when">2017</span>
@@ -837,7 +821,6 @@
           <div class="chart-box"><canvas id="skillsChart"></canvas></div>
         </li>
       </ol>
-        <span class="axis-tag x">""</span>
       </div>
     </section>
 
